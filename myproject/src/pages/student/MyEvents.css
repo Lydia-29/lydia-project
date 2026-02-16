@@ -1,0 +1,63 @@
+.roadmap-container {
+    padding: 50px;
+    background: #050505;
+    min-height: 100vh;
+    color: white;
+}
+
+.roadmap-header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.glitch-text {
+    font-size: 2rem;
+    color: #00d2ff;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px #ff00c1;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.mission-card:hover {
+    border-color: #00d2ff;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+}
+
+.mission-status-tag {
+    font-size: 0.7rem;
+    color: #00d2ff;
+    border: 1px solid #00d2ff;
+    padding: 4px 10px;
+    width: fit-content;
+    margin-bottom: 15px;
+}
+
+.abort-btn {
+    background: transparent;
+    border: 1px solid #ff3b30;
+    color: #ff3b30;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.abort-btn:hover {
+    background: #ff3b30;
+    color: white;
+}

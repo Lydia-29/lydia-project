@@ -1,0 +1,221 @@
+/* StudentCalendar.css - Light Theme Override */
+
+:root {
+    --nexus-gold: #b8860b;        /* Slightly deeper gold for readability on white */
+    --nexus-emerald: #059669;     /* Deeper emerald */
+    --nexus-bg: #f8fafc;          /* Light slate gray background */
+    --nexus-border: rgba(0, 0, 0, 0.1);
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --text-main: #1e293b;         /* Dark slate for text */
+    --text-dim: #64748b;
+}
+
+.nexus-wrapper.light-theme {
+    background: var(--nexus-bg);
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(157, 80, 187, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+    min-height: 100vh;
+    color: var(--text-main);
+}
+
+/* --- LIGHT GLASS PANELS --- */
+.nexus-wrapper.light-theme .glass-panel {
+    background: var(--glass-bg) !important;
+    border: 1px solid var(--nexus-border) !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* --- CALENDAR LIGHT THEME --- */
+.nexus-wrapper.light-theme .rbc-calendar {
+    color: #334155;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.nexus-wrapper.light-theme .rbc-header {
+    color: var(--nexus-gold) !important;
+    background: #f1f5f9;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.nexus-wrapper.light-theme .rbc-day-bg {
+    background: #ffffff;
+    border-left: 1px solid #e2e8f0 !important;
+}
+
+.nexus-wrapper.light-theme .rbc-today {
+    background: #f0fdf4 !important; /* Very light emerald */
+}
+
+.nexus-wrapper.light-theme .rbc-off-range-bg {
+    background: #f8fafc !important;
+}
+
+.nexus-wrapper.light-theme .rbc-toolbar button {
+    color: var(--text-main);
+    border: 1px solid #e2e8f0;
+}
+
+.nexus-wrapper.light-theme .rbc-toolbar button:hover {
+    background: #f1f5f9;
+}
+
+.nexus-wrapper.light-theme .rbc-toolbar button.rbc-active {
+    background: var(--nexus-gold) !important;
+    color: white !important;
+}
+
+/* --- SIDEBAR & CONTENT --- */
+.nexus-wrapper.light-theme .briefing-content h2 {
+    color: #0f172a;
+}
+
+.nexus-wrapper.light-theme .stat-box {
+    background: #f1f5f9;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.nexus-wrapper.light-theme .deadline-alert {
+    background: rgba(239, 68, 68, 0.05);
+}
+
+.nexus-wrapper.light-theme .deadline-alert p {
+    color: #b91c1c;
+}
+
+.nexus-wrapper.light-theme .nexus-back-btn {
+    border-color: var(--nexus-gold);
+    color: var(--nexus-gold);
+}
+
+/* --- MODAL LIGHT THEME --- */
+.nexus-wrapper.light-theme .nexus-modal {
+    background: #ffffff !important;
+    color: #1e293b;
+}
+
+.nexus-wrapper.light-theme .input-group input {
+    background: #f8fafc !important;
+    color: #1e293b !important;
+    border: 1px solid #e2e8f0 !important;
+}/* StudentCalendar.css - Light Theme with Visible Text */
+
+:root {
+    --nexus-gold: #b8860b;        
+    --nexus-emerald: #059669;     
+    --nexus-bg: #f8fafc;          
+    --nexus-border: rgba(0, 0, 0, 0.1);
+    --glass-bg: rgba(255, 255, 255, 0.95);
+    --text-main: #1e293b;         /* Dark Slate for visibility */
+    --text-dim: #64748b;
+}
+
+.light-theme-container {
+    padding: 20px;
+    background: var(--nexus-bg);
+    min-height: 100vh;
+    color: var(--text-main);
+}
+
+/* --- FIX: CALENDAR TEXT VISIBILITY --- */
+.light-theme-container .rbc-calendar {
+    background: #ffffff;
+    color: #1e293b !important; /* Forces global text to dark */
+    border-radius: 12px;
+}
+
+/* Specifically target the date numbers */
+.light-theme-container .rbc-date-cell, 
+.light-theme-container .rbc-date-cell a {
+    color: #1e293b !important;
+    font-weight: 600;
+    padding: 5px;
+}
+
+/* Toolbar (Month/Year Label) */
+.light-theme-container .rbc-toolbar-label {
+    color: #1e293b !important;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Day Headers (Sun, Mon, etc.) */
+.light-theme-container .rbc-header {
+    color: var(--nexus-gold) !important;
+    background: #f1f5f9;
+    padding: 12px !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* Grid & Today Highlight */
+.light-theme-container .rbc-day-bg {
+    background: #ffffff;
+    border-left: 1px solid #e2e8f0 !important;
+}
+
+.light-theme-container .rbc-today {
+    background: #f0fdf4 !important;
+}
+
+.light-theme-container .rbc-off-range-bg {
+    background: #f8fafc !important;
+}
+
+/* Buttons */
+.light-theme-container .rbc-toolbar button {
+    color: #1e293b !important;
+    border: 1px solid #cbd5e1 !important;
+}
+
+.light-theme-container .rbc-toolbar button.rbc-active {
+    background: var(--nexus-gold) !important;
+    color: white !important;
+}
+
+/* Panels & Briefing */
+.light-theme-container .glass-panel {
+    background: #ffffff !important;
+    border: 1px solid var(--nexus-border) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.light-theme-container .briefing-header h2 {
+    color: #0f172a;
+}
+
+.light-theme-container .stat-box {
+    background: #f1f5f9;
+}
+
+.light-theme-container .deadline-alert {
+    background: rgba(239, 68, 68, 0.08);
+    border-left: 4px solid #ef4444;
+}
+
+.light-theme-container .deadline-alert p {
+    color: #b91c1c;
+}
+
+/* Header UI */
+.light-theme-container .nexus-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.light-theme-container .nexus-back-btn {
+    border: 1px solid var(--nexus-gold);
+    color: var(--nexus-gold);
+}
+
+.light-theme-container .nexus-status-pill {
+    background: white;
+    border: 1px solid var(--nexus-border);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
